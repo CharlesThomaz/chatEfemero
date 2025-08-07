@@ -1,31 +1,34 @@
 /* Estilo geral da página */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: 'Roboto', sans-serif; /* Fonte mais moderna e profissional */
+    background-color: #f4f7fb; /* Cor de fundo suave e clara */
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
     margin: 0;
+    color: #333; /* Cor de texto mais escura para legibilidade */
 }
 
 /* Container principal */
 .container {
     width: 400px;
-    background-color: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    padding: 20px;
+    background-color: #ffffff; /* Cor do fundo do container */
+    border-radius: 12px; /* Borda arredondada mais suave */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra mais suave e profissional */
+    padding: 30px;
     display: flex;
     flex-direction: column;
     gap: 20px;
+    border: 1px solid #e0e0e0; /* Borda sutil para destaque */
 }
 
 /* Estilo do título */
 h1 {
     text-align: center;
-    font-size: 1.5rem;
-    color: #333;
+    font-size: 1.8rem; /* Fonte maior para o título */
+    color: #2c3e50; /* Tom de azul mais escuro para transmitir confiança */
+    margin-bottom: 15px;
 }
 
 /* Formulário de nome */
@@ -36,25 +39,33 @@ h1 {
 }
 
 #name {
-    padding: 8px;
+    padding: 10px;
     font-size: 1rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    width: 70%;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 75%; /* Maior largura para o campo de nome */
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease; /* Efeito suave ao interagir */
+}
+
+#name:focus {
+    border-color: #3498db; /* Cor de destaque para o campo de nome */
+    outline: none;
 }
 
 button {
-    padding: 8px 12px;
+    padding: 10px 15px;
     font-size: 1rem;
-    background-color: #4CAF50;
+    background-color: #3498db; /* Azul confiável e moderno */
     color: white;
     border: none;
-    border-radius: 4px;
+    border-radius: 8px;
     cursor: pointer;
+    transition: background-color 0.3s ease; /* Efeito suave ao passar o mouse */
 }
 
 button:hover {
-    background-color: #45a049;
+    background-color: #2980b9; /* Cor mais escura quando o botão é pressionado */
 }
 
 /* Formulário de mensagens */
@@ -64,39 +75,49 @@ button:hover {
 }
 
 #message {
-    padding: 10px;
+    padding: 12px;
     font-size: 1rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-bottom: 15px;
     resize: none;
+    transition: border-color 0.3s ease;
 }
 
+#message:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Lista de mensagens */
 ul {
     list-style-type: none;
     padding: 0;
     margin-top: 20px;
-    max-height: 200px;
+    max-height: 250px;
     overflow-y: auto;
-    border-top: 1px solid #ccc;
-    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
 }
 
 li {
-    background-color: #f1f1f1;
-    padding: 8px;
-    margin-bottom: 8px;
-    border-radius: 4px;
+    background-color: #ecf0f1; /* Fundo mais suave para as mensagens */
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
     display: flex;
     justify-content: space-between;
     gap: 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); /* Sombra suave para cada mensagem */
 }
 
 li span {
     font-size: 1rem;
-    color: #333;
+    color: #34495e; /* Cor de texto profissional e legível */
 }
 
 strong {
-    color: #007BFF;
+    color: #3498db; /* Cor para o nome do remetente */
+    font-weight: bold;
 }
