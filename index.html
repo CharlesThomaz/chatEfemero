@@ -1,37 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chat Efêmero</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <main>
-        <div>
-            <h1>Anônimo</h1>
-            <form class="forms" id="form-name">
-                <input type="text" name="name" id="name" placeholder="Digite seu nome">
-                <button type="submit" id="cadastrarNome">Cadastrar</button>
-            </form>
-        </div>
-        <div>
-            <form class="forms" id="form-message">
-                <input type="text" name="" id="message" placeholder="Digite sua mensagem">
-                <button type="submit">Enviar</button>
-            </form>
-            <ul>
-                <li><span>Mensagens: </span></li>
-            </ul>
-        </div>
+  <main>
+    <h1>Lista de Tarefas</h1>
 
-    </main>
+    <form id="form-task">
+      <input type="text" id="task" placeholder="Digite uma tarefa" />
+      <button type="submit">Adicionar</button>
+    </form>
 
-    <script src="script.js"></script>
+    <ul id="task-list"></ul>
+  </main>
 
+  <script src="script.js"></script>
 </body>
-
 </html>
